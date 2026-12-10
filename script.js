@@ -158,7 +158,7 @@
         var r = ruler.getBoundingClientRect();
         var p = clamp((vh - r.top) / (vh + r.height), 0, 1);
         var track = rMoon.parentNode.clientWidth - rMoon.clientWidth;
-        rMoon.style.transform = 'translateX(' + (p * track).toFixed(1) + 'px) rotate(' + (p * 300).toFixed(0) + 'deg)';
+        rMoon.style.transform = 'translateX(' + (p * track).toFixed(1) + 'px)';
       }
       if (eclOn && stage) {
         var e = ecl.getBoundingClientRect();

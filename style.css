@@ -99,10 +99,10 @@ html:not(.js) .night { display: none; }
 
 .art { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
 .art img { position: absolute; }
-.a-saturno { width: clamp(220px, 27vw, 420px); right: 4vw; top: 13vh; }
-.a-luneta { width: clamp(120px, 12vw, 190px); left: 1.5vw; top: 30vh; }
-.a-lua { width: clamp(90px, 9vw, 150px); left: 5vw; bottom: 9vh; }
-.a-foguete { width: clamp(46px, 4.6vw, 74px); left: 27vw; bottom: 12vh; rotate: 52deg; }
+.a-saturno { width: clamp(240px, 29vw, 460px); right: 3vw; top: 14vh; }
+.a-luneta { width: clamp(130px, 14vw, 220px); left: 1.5vw; top: 26vh; }
+.a-lua { width: clamp(64px, 6.4vw, 104px); left: 6vw; bottom: 6vh; }
+.a-foguete { width: clamp(58px, 5.6vw, 90px); left: 26vw; bottom: 8vh; }
 .a-satelite { width: clamp(120px, 12vw, 190px); left: 50%; bottom: 3vh; margin-left: -6vw; }
 .float-a { animation: floatA 9s ease-in-out infinite; }
 .float-b { animation: floatB 11s ease-in-out infinite; }
@@ -121,7 +121,7 @@ html:not(.js) .night { display: none; }
   font-size: clamp(28px, 4.1vw, 60px); line-height: 1.12; letter-spacing: -.035em;
 }
 .ico { display: inline-block; height: 1.05em; width: auto; vertical-align: -.16em; margin: 0 .06em; }
-.ico-w { height: .95em; }
+.ico-w { height: .9em; }
 .stats { max-width: var(--max); margin: clamp(56px, 8vw, 110px) auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 40px); text-align: left; }
 .stats li { border-top: 1.5px solid var(--ink); padding-top: 16px; }
 .stats b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(26px, 2.6vw, 38px); text-transform: uppercase; line-height: 1; letter-spacing: -.01em; }
@@ -138,7 +138,7 @@ html:not(.js) .night { display: none; }
   background: repeating-linear-gradient(90deg, var(--ink) 0 1.2px, transparent 1.2px 24px) top / 100% 10px no-repeat,
               repeating-linear-gradient(90deg, var(--ink) 0 1.5px, transparent 1.5px 120px) top / 100% 20px no-repeat;
 }
-.ruler-moon { position: absolute; top: -21px; left: 0; width: 40px; will-change: transform; }
+.ruler-moon { position: absolute; top: -27px; left: 0; width: 34px; will-change: transform; }
 .steps { max-width: var(--max); margin: 34px auto 0; display: grid; grid-template-columns: repeat(4, 1fr); }
 .steps li { padding: 4px 22px 0; border-left: 1.5px solid var(--ink); }
 .steps img { height: 92px; width: auto; margin: 16px 0 18px; }
@@ -264,9 +264,9 @@ html:not(.js) .constel-stars g { opacity: 1; }
   font-size: clamp(100px, 24.5vw, 380px); line-height: .8; letter-spacing: -.02em;
   -webkit-text-stroke-width: .03em; text-shadow: .02em .02em 0 var(--ink), .04em .04em 0 var(--ink);
 }
-.f-luneta { position: absolute; width: clamp(60px, 7vw, 110px); left: 58%; bottom: 74%; }
-.f-lua { position: absolute; width: clamp(60px, 8vw, 130px); right: 3%; bottom: 62%; }
-.f-satelite { position: absolute; width: clamp(80px, 9vw, 140px); left: 8%; bottom: 82%; }
+.f-luneta { position: absolute; width: clamp(90px, 11vw, 170px); left: 58%; bottom: 74%; }
+.f-lua { position: absolute; width: clamp(44px, 5vw, 80px); right: 3%; bottom: 62%; }
+.f-satelite { position: absolute; width: clamp(50px, 5.5vw, 86px); left: 8%; bottom: 82%; }
 .foot { position: relative; z-index: 2; background: var(--paper); color: var(--ink); display: flex; justify-content: space-between; gap: 16px; margin: 0 calc(var(--pad) * -1); padding: 18px var(--pad); padding-bottom: calc(18px + env(safe-area-inset-bottom)); font-size: .64rem; }
 .foot a:hover { text-decoration: underline; }
 
@@ -294,8 +294,8 @@ html:not(.js) .constel-stars g { opacity: 1; }
   .hero-title { font-size: clamp(38px, 11.6vw, 64px); }
   .a-saturno { width: 50vw; right: -9vw; top: 8vh; }
   .a-luneta { width: 24vw; left: 2vw; top: auto; bottom: 24vh; }
-  .a-lua { width: 22vw; left: 4vw; bottom: 8vh; }
-  .a-foguete { width: 10vw; left: 34vw; bottom: 6vh; }
+  .a-lua { width: 15vw; left: 5vw; bottom: 7vh; }
+  .a-foguete { width: 12vw; left: 33vw; bottom: 5vh; }
   .a-satelite { width: 30vw; left: auto; right: 4vw; margin: 0; bottom: 9vh; }
   .hero-hint { left: 0; right: 0; text-align: center; }
 
