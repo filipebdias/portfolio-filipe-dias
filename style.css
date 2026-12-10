@@ -168,13 +168,17 @@ html:not(.js) .night { display: none; }
 .clients-sec { padding-top: clamp(20px, 3vw, 40px); position: relative; }
 .rows { max-width: var(--max); margin: 0 auto; border-top: 1px solid var(--line-d); }
 .row {
-  display: grid; grid-template-columns: 110px minmax(180px, 1.1fr) 2fr 120px 100px; gap: 24px; align-items: center;
+  display: grid; grid-template-columns: 80px 132px minmax(170px, 1fr) 2fr 110px 96px; gap: 24px; align-items: center;
   padding: 22px 6px; border-bottom: 1px solid var(--line-d);
   transition: background .25s;
 }
 .row:hover { background: rgba(255, 255, 255, .04); }
 .row-code b { display: block; font-family: var(--display); font-weight: 400; font-size: 2rem; line-height: 1; }
 .row-code span { font-family: var(--mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.row-logo { width: 132px; height: 72px; background: #fff; border-radius: 10px; padding: 10px 14px; display: flex; align-items: center; justify-content: center; gap: 8px; transition: transform .25s; }
+.row:hover .row-logo { transform: rotate(-3deg) scale(1.04); }
+.row-logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.row-logo.duo img { max-width: calc(50% - 4px); }
 .row h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 1.05rem; line-height: 1.15; letter-spacing: .01em; }
 .row p { font-size: .92rem; color: #c9c9c3; }
 .row-seg { font-family: var(--mono); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -276,7 +280,8 @@ html:not(.js) .constel-stars g { opacity: 1; }
 
 /* ---------- tablet ---------- */
 @media (max-width: 1024px) {
-  .row { grid-template-columns: 90px 1fr 2fr 90px; }
+  .row { grid-template-columns: 64px 116px 1fr 2fr 90px; }
+  .row-logo { width: 116px; height: 64px; }
   .row-seg { display: none; }
   .steps { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
   .plates { grid-template-columns: 1fr 1fr; }
@@ -313,7 +318,8 @@ html:not(.js) .constel-stars g { opacity: 1; }
   .eclipse-corona { width: 210vw; }
 
   .row { grid-template-columns: 58px 1fr; gap: 6px 14px; padding: 18px 2px; align-items: start; }
-  .row-code { grid-row: 1 / span 3; }
+  .row-code { grid-row: 1 / span 4; }
+  .row-logo { grid-column: 2; width: 112px; height: 60px; padding: 8px 12px; margin-bottom: 4px; }
   .row-code b { font-size: 1.5rem; }
   .row p, .row h3, .row-links { grid-column: 2; }
   .row-links { text-align: left; }
