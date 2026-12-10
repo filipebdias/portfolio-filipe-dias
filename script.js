@@ -9,6 +9,16 @@
    ou movimento reduzido desligam as ondulações. Sem este arquivo o site aparece inteiro. */
 (function () {
   'use strict';
+
+  // foto ao lado do nome: acompanha o lugar reservado no menu
+  var avatar = document.querySelector('[data-avatar]'), mark = document.querySelector('[data-brand-mark]');
+  function placeAvatar() {
+    if (!avatar || !mark) return;
+    var r = mark.getBoundingClientRect();
+    avatar.style.left = r.left + 'px'; avatar.style.top = r.top + 'px';
+  }
+  placeAvatar(); window.addEventListener('resize', placeAvatar, { passive: true });
+  window.addEventListener('load', placeAvatar);
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var conn = navigator.connection || {};
